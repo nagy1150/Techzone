@@ -1,0 +1,8 @@
+{
+  "name": "techzone-seed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Uploads sample_products.json into Cloud Firestore (products collection)",
+  "scripts": { "seed": "node seed_products.js" },
+  "dependencies": { "firebase-admin": "^12.7.0" }
+}

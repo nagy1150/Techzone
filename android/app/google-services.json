@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "979405304890",
+    "project_id": "techzone-8d587",
+    "storage_bucket": "techzone-8d587.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:979405304890:android:5e75cded7f038bc4a4f103",
+        "android_client_info": {
+          "package_name": "com.example.techzone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrJnbw7pf7uB7M738ihFcY-ZdMlwJLabE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

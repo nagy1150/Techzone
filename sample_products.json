@@ -1,0 +1,872 @@
+[
+  {
+    "id": "iphone16promax",
+    "name": "iPhone 16 Pro Max",
+    "brand": "Apple",
+    "category": "Smartphones",
+    "description": "iPhone 16 Pro Max smartphone from Apple. Fast performance, great display and camera for everyday use.",
+    "price": 65999,
+    "stock": 8,
+    "imageUrl": "assets/products/iphone16promax.png"
+  },
+  {
+    "id": "galaxys25ultra",
+    "name": "Samsung Galaxy S25 Ultra",
+    "brand": "Samsung",
+    "category": "Smartphones",
+    "description": "Samsung Galaxy S25 Ultra smartphone from Samsung. Fast performance, great display and camera for everyday use.",
+    "price": 55999,
+    "stock": 10,
+    "imageUrl": "assets/products/galaxys25ultra.png"
+  },
+  {
+    "id": "redminote14pro",
+    "name": "Redmi Note 14 Pro",
+    "brand": "Xiaomi",
+    "category": "Smartphones",
+    "description": "Redmi Note 14 Pro smartphone from Xiaomi. Fast performance, great display and camera for everyday use.",
+    "price": 14999,
+    "stock": 15,
+    "imageUrl": "assets/products/redminote14pro.png"
+  },
+  {
+    "id": "opporeno13",
+    "name": "OPPO Reno13 5G",
+    "brand": "OPPO",
+    "category": "Smartphones",
+    "description": "OPPO Reno13 5G smartphone from OPPO. Fast performance, great display and camera for everyday use.",
+    "price": 22999,
+    "stock": 12,
+    "imageUrl": "assets/products/opporeno13.png"
+  },
+  {
+    "id": "oneplus13",
+    "name": "OnePlus 13",
+    "brand": "OnePlus",
+    "category": "Smartphones",
+    "description": "OnePlus 13 smartphone from OnePlus. Fast performance, great display and camera for everyday use.",
+    "price": 39999,
+    "stock": 8,
+    "imageUrl": "assets/products/oneplus13.png"
+  },
+  {
+    "id": "pixel9",
+    "name": "Google Pixel 9",
+    "brand": "Google",
+    "category": "Smartphones",
+    "description": "Google Pixel 9 smartphone from Google. Fast performance, great display and camera for everyday use.",
+    "price": 34999,
+    "stock": 10,
+    "imageUrl": "assets/products/pixel9.png"
+  },
+  {
+    "id": "realmegt7pro",
+    "name": "realme GT 7 Pro",
+    "brand": "realme",
+    "category": "Smartphones",
+    "description": "realme GT 7 Pro smartphone from realme. Fast performance, great display and camera for everyday use.",
+    "price": 29999,
+    "stock": 8,
+    "imageUrl": "assets/products/realmegt7pro.png"
+  },
+  {
+    "id": "xiaomi14t",
+    "name": "Xiaomi 14T",
+    "brand": "Xiaomi",
+    "category": "Smartphones",
+    "description": "Xiaomi 14T smartphone from Xiaomi. Fast performance, great display and camera for everyday use.",
+    "price": 24999,
+    "stock": 10,
+    "imageUrl": "assets/products/xiaomi14t.png"
+  },
+  {
+    "id": "nothingphone3",
+    "name": "Nothing Phone (3)",
+    "brand": "Nothing",
+    "category": "Smartphones",
+    "description": "Nothing Phone (3) smartphone from Nothing. Fast performance, great display and camera for everyday use.",
+    "price": 37999,
+    "stock": 8,
+    "imageUrl": "assets/products/nothingphone3.png"
+  },
+  {
+    "id": "infinixgt30",
+    "name": "Infinix GT 30",
+    "brand": "Infinix",
+    "category": "Smartphones",
+    "description": "Infinix GT 30 smartphone from Infinix. Fast performance, great display and camera for everyday use.",
+    "price": 17999,
+    "stock": 12,
+    "imageUrl": "assets/products/infinixgt30.png"
+  },
+  {
+    "id": "hpvictus15",
+    "name": "HP Victus 15",
+    "brand": "HP",
+    "category": "Laptops",
+    "description": "HP Victus 15 laptop from HP. Powerful performance for study, work and gaming.",
+    "price": 39999,
+    "stock": 6,
+    "imageUrl": "assets/products/hpvictus15.png"
+  },
+  {
+    "id": "asustuff15",
+    "name": "ASUS TUF F15",
+    "brand": "ASUS",
+    "category": "Laptops",
+    "description": "ASUS TUF F15 laptop from ASUS. Powerful performance for study, work and gaming.",
+    "price": 45999,
+    "stock": 5,
+    "imageUrl": "assets/products/asustuff15.png"
+  },
+  {
+    "id": "acernitrov15",
+    "name": "Acer Nitro V 15",
+    "brand": "Acer",
+    "category": "Laptops",
+    "description": "Acer Nitro V 15 laptop from Acer. Powerful performance for study, work and gaming.",
+    "price": 42999,
+    "stock": 7,
+    "imageUrl": "assets/products/acernitrov15.png"
+  },
+  {
+    "id": "macbookprom4",
+    "name": "MacBook Pro M4",
+    "brand": "Apple",
+    "category": "Laptops",
+    "description": "MacBook Pro M4 laptop from Apple. Powerful performance for study, work and gaming.",
+    "price": 89999,
+    "stock": 4,
+    "imageUrl": "assets/products/macbookprom4.png"
+  },
+  {
+    "id": "lenovolegion5",
+    "name": "Lenovo Legion 5",
+    "brand": "Lenovo",
+    "category": "Laptops",
+    "description": "Lenovo Legion 5 laptop from Lenovo. Powerful performance for study, work and gaming.",
+    "price": 49999,
+    "stock": 6,
+    "imageUrl": "assets/products/lenovolegion5.png"
+  },
+  {
+    "id": "dellxps13",
+    "name": "Dell XPS 13",
+    "brand": "Dell",
+    "category": "Laptops",
+    "description": "Dell XPS 13 laptop from Dell. Powerful performance for study, work and gaming.",
+    "price": 74999,
+    "stock": 5,
+    "imageUrl": "assets/products/dellxps13.png"
+  },
+  {
+    "id": "msistealth16",
+    "name": "MSI Stealth 16",
+    "brand": "MSI",
+    "category": "Laptops",
+    "description": "MSI Stealth 16 laptop from MSI. Powerful performance for study, work and gaming.",
+    "price": 64999,
+    "stock": 5,
+    "imageUrl": "assets/products/msistealth16.png"
+  },
+  {
+    "id": "razerblade14",
+    "name": "Razer Blade 14",
+    "brand": "Razer",
+    "category": "Laptops",
+    "description": "Razer Blade 14 laptop from Razer. Powerful performance for study, work and gaming.",
+    "price": 64999,
+    "stock": 5,
+    "imageUrl": "assets/products/razerblade14.png"
+  },
+  {
+    "id": "ipadprom4",
+    "name": "iPad Pro M4",
+    "brand": "Apple",
+    "category": "Tablets",
+    "description": "iPad Pro M4 tablet from Apple. Large bright screen for entertainment, study and productivity.",
+    "price": 65999,
+    "stock": 8,
+    "imageUrl": "assets/products/ipadprom4.png"
+  },
+  {
+    "id": "tabs10ultra",
+    "name": "Galaxy Tab S10 Ultra",
+    "brand": "Samsung",
+    "category": "Tablets",
+    "description": "Galaxy Tab S10 Ultra tablet from Samsung. Large bright screen for entertainment, study and productivity.",
+    "price": 49999,
+    "stock": 10,
+    "imageUrl": "assets/products/tabs10ultra.png"
+  },
+  {
+    "id": "xiaomipad7",
+    "name": "Xiaomi Pad 7",
+    "brand": "Xiaomi",
+    "category": "Tablets",
+    "description": "Xiaomi Pad 7 tablet from Xiaomi. Large bright screen for entertainment, study and productivity.",
+    "price": 16999,
+    "stock": 12,
+    "imageUrl": "assets/products/xiaomipad7.png"
+  },
+  {
+    "id": "lenovom11",
+    "name": "Lenovo Tab M11",
+    "brand": "Lenovo",
+    "category": "Tablets",
+    "description": "Lenovo Tab M11 tablet from Lenovo. Large bright screen for entertainment, study and productivity.",
+    "price": 9499,
+    "stock": 15,
+    "imageUrl": "assets/products/lenovom11.png"
+  },
+  {
+    "id": "ipadmini7",
+    "name": "iPad Mini A17 Pro",
+    "brand": "Apple",
+    "category": "Tablets",
+    "description": "iPad Mini A17 Pro tablet from Apple. Large bright screen for entertainment, study and productivity.",
+    "price": 29999,
+    "stock": 7,
+    "imageUrl": "assets/products/ipadmini7.png"
+  },
+  {
+    "id": "ps5pro",
+    "name": "PS5 Pro",
+    "brand": "Sony",
+    "category": "Gaming",
+    "description": "PS5 Pro from Sony. Gaming gear built for comfort, precision and performance.",
+    "price": 49999,
+    "stock": 6,
+    "imageUrl": "assets/products/ps5pro.png"
+  },
+  {
+    "id": "xboxcontroller",
+    "name": "Xbox Controller",
+    "brand": "Microsoft",
+    "category": "Gaming",
+    "description": "Xbox Controller from Microsoft. Gaming gear built for comfort, precision and performance.",
+    "price": 3499,
+    "stock": 15,
+    "imageUrl": "assets/products/xboxcontroller.png"
+  },
+  {
+    "id": "dualsenseedge",
+    "name": "DualSense Edge",
+    "brand": "Sony",
+    "category": "Gaming",
+    "description": "DualSense Edge from Sony. Gaming gear built for comfort, precision and performance.",
+    "price": 11999,
+    "stock": 10,
+    "imageUrl": "assets/products/dualsenseedge.png"
+  },
+  {
+    "id": "razerdeathadder",
+    "name": "Razer DeathAdder V3",
+    "brand": "Razer",
+    "category": "Gaming",
+    "description": "Razer DeathAdder V3 from Razer. Gaming gear built for comfort, precision and performance.",
+    "price": 2999,
+    "stock": 20,
+    "imageUrl": "assets/products/razerdeathadder.png"
+  },
+  {
+    "id": "logitechg29",
+    "name": "Logitech G29",
+    "brand": "Logitech",
+    "category": "Gaming",
+    "description": "Logitech G29 from Logitech. Gaming gear built for comfort, precision and performance.",
+    "price": 14999,
+    "stock": 5,
+    "imageUrl": "assets/products/logitechg29.png"
+  },
+  {
+    "id": "hyperxcloud3",
+    "name": "HyperX Cloud III",
+    "brand": "HyperX",
+    "category": "Gaming",
+    "description": "HyperX Cloud III from HyperX. Gaming gear built for comfort, precision and performance.",
+    "price": 4999,
+    "stock": 18,
+    "imageUrl": "assets/products/hyperxcloud3.png"
+  },
+  {
+    "id": "redragonk552",
+    "name": "Redragon K552",
+    "brand": "Redragon",
+    "category": "Gaming",
+    "description": "Redragon K552 from Redragon. Gaming gear built for comfort, precision and performance.",
+    "price": 1999,
+    "stock": 25,
+    "imageUrl": "assets/products/redragonk552.png"
+  },
+  {
+    "id": "logitechg502",
+    "name": "Logitech G502",
+    "brand": "Logitech",
+    "category": "Gaming",
+    "description": "Logitech G502 from Logitech. Gaming gear built for comfort, precision and performance.",
+    "price": 2799,
+    "stock": 20,
+    "imageUrl": "assets/products/logitechg502.png"
+  },
+  {
+    "id": "elgatostreamdeck",
+    "name": "Elgato Stream Deck",
+    "brand": "Elgato",
+    "category": "Gaming",
+    "description": "Elgato Stream Deck from Elgato. Gaming gear built for comfort, precision and performance.",
+    "price": 8999,
+    "stock": 6,
+    "imageUrl": "assets/products/elgatostreamdeck.png"
+  },
+  {
+    "id": "razerblackshark",
+    "name": "Razer BlackShark V2",
+    "brand": "Razer",
+    "category": "Gaming",
+    "description": "Razer BlackShark V2 from Razer. Gaming gear built for comfort, precision and performance.",
+    "price": 5999,
+    "stock": 12,
+    "imageUrl": "assets/products/razerblackshark.png"
+  },
+  {
+    "id": "airpodsmax",
+    "name": "AirPods Max",
+    "brand": "Apple",
+    "category": "Audio",
+    "description": "AirPods Max from Apple. Clear, immersive sound for music, calls and movies.",
+    "price": 29999,
+    "stock": 6,
+    "imageUrl": "assets/products/airpodsmax.png"
+  },
+  {
+    "id": "sonywh1000xm5",
+    "name": "Sony WH-1000XM5",
+    "brand": "Sony",
+    "category": "Audio",
+    "description": "Sony WH-1000XM5 from Sony. Clear, immersive sound for music, calls and movies.",
+    "price": 16999,
+    "stock": 8,
+    "imageUrl": "assets/products/sonywh1000xm5.png"
+  },
+  {
+    "id": "galaxybuds3pro",
+    "name": "Galaxy Buds3 Pro",
+    "brand": "Samsung",
+    "category": "Audio",
+    "description": "Galaxy Buds3 Pro from Samsung. Clear, immersive sound for music, calls and movies.",
+    "price": 8999,
+    "stock": 12,
+    "imageUrl": "assets/products/galaxybuds3pro.png"
+  },
+  {
+    "id": "jblcharge5",
+    "name": "JBL Charge 5",
+    "brand": "JBL",
+    "category": "Audio",
+    "description": "JBL Charge 5 from JBL. Clear, immersive sound for music, calls and movies.",
+    "price": 6499,
+    "stock": 10,
+    "imageUrl": "assets/products/jblcharge5.png"
+  },
+  {
+    "id": "sonylinkbuds",
+    "name": "Sony LinkBuds S",
+    "brand": "Sony",
+    "category": "Audio",
+    "description": "Sony LinkBuds S from Sony. Clear, immersive sound for music, calls and movies.",
+    "price": 7499,
+    "stock": 10,
+    "imageUrl": "assets/products/sonylinkbuds.png"
+  },
+  {
+    "id": "applewatch10",
+    "name": "Apple Watch Series 10",
+    "brand": "Apple",
+    "category": "Accessories",
+    "description": "Apple Watch Series 10 from Apple. A useful everyday tech accessory.",
+    "price": 24999,
+    "stock": 9,
+    "imageUrl": "assets/products/applewatch10.png"
+  },
+  {
+    "id": "anker737",
+    "name": "Anker 737 Power Bank",
+    "brand": "Anker",
+    "category": "Accessories",
+    "description": "Anker 737 Power Bank from Anker. A useful everyday tech accessory.",
+    "price": 5999,
+    "stock": 20,
+    "imageUrl": "assets/products/anker737.png"
+  },
+  {
+    "id": "samsungt7shield",
+    "name": "Samsung T7 Shield",
+    "brand": "Samsung",
+    "category": "Accessories",
+    "description": "Samsung T7 Shield from Samsung. A useful everyday tech accessory.",
+    "price": 7999,
+    "stock": 15,
+    "imageUrl": "assets/products/samsungt7shield.png"
+  },
+  {
+    "id": "logitechc020",
+    "name": "Logitech C920 Webcam",
+    "brand": "Logitech",
+    "category": "Accessories",
+    "description": "Logitech C920 Webcam from Logitech. A useful everyday tech accessory.",
+    "price": 3999,
+    "stock": 10,
+    "imageUrl": "assets/products/logitechc020.png"
+  },
+  {
+    "id": "belkincharger",
+    "name": "Belkin Wireless Charger",
+    "brand": "Belkin",
+    "category": "Accessories",
+    "description": "Belkin Wireless Charger from Belkin. A useful everyday tech accessory.",
+    "price": 2999,
+    "stock": 12,
+    "imageUrl": "assets/products/belkincharger.png"
+  },
+  {
+    "id": "odysseyg5",
+    "name": "Samsung Odyssey G5",
+    "brand": "Samsung",
+    "category": "Monitors",
+    "description": "Samsung Odyssey G5 monitor from Samsung. Sharp, smooth display for gaming and work.",
+    "price": 12999,
+    "stock": 8,
+    "imageUrl": "assets/products/odysseyg5.png"
+  },
+  {
+    "id": "lg27gp850",
+    "name": "LG UltraGear 27GP850",
+    "brand": "LG",
+    "category": "Monitors",
+    "description": "LG UltraGear 27GP850 monitor from LG. Sharp, smooth display for gaming and work.",
+    "price": 15999,
+    "stock": 7,
+    "imageUrl": "assets/products/lg27gp850.png"
+  },
+  {
+    "id": "asusvg249",
+    "name": "ASUS TUF VG249Q1A",
+    "brand": "ASUS",
+    "category": "Monitors",
+    "description": "ASUS TUF VG249Q1A monitor from ASUS. Sharp, smooth display for gaming and work.",
+    "price": 8999,
+    "stock": 10,
+    "imageUrl": "assets/products/asusvg249.png"
+  },
+  {
+    "id": "dells722qc",
+    "name": "Dell S2722QC",
+    "brand": "Dell",
+    "category": "Monitors",
+    "description": "Dell S2722QC monitor from Dell. Sharp, smooth display for gaming and work.",
+    "price": 18999,
+    "stock": 5,
+    "imageUrl": "assets/products/dells722qc.png"
+  },
+  {
+    "id": "msig244f",
+    "name": "MSI G244F",
+    "brand": "MSI",
+    "category": "Monitors",
+    "description": "MSI G244F monitor from MSI. Sharp, smooth display for gaming and work.",
+    "price": 7999,
+    "stock": 12,
+    "imageUrl": "assets/products/msig244f.png"
+  },
+  {
+    "id": "rtx4070super",
+    "name": "RTX 4070 SUPER",
+    "brand": "NVIDIA",
+    "category": "Components",
+    "description": "RTX 4070 SUPER from NVIDIA. PC component for building or upgrading your computer.",
+    "price": 35999,
+    "stock": 5,
+    "imageUrl": "assets/products/rtx4070super.png"
+  },
+  {
+    "id": "ryzen7800x3d",
+    "name": "Ryzen 7 7800X3D",
+    "brand": "AMD",
+    "category": "Components",
+    "description": "Ryzen 7 7800X3D from AMD. PC component for building or upgrading your computer.",
+    "price": 23999,
+    "stock": 8,
+    "imageUrl": "assets/products/ryzen7800x3d.png"
+  },
+  {
+    "id": "corsair32gb",
+    "name": "Corsair 32GB RAM",
+    "brand": "Corsair",
+    "category": "Components",
+    "description": "Corsair 32GB RAM from Corsair. PC component for building or upgrading your computer.",
+    "price": 6999,
+    "stock": 15,
+    "imageUrl": "assets/products/corsair32gb.png"
+  },
+  {
+    "id": "samsung990pro",
+    "name": "Samsung 990 PRO SSD",
+    "brand": "Samsung",
+    "category": "Components",
+    "description": "Samsung 990 PRO SSD from Samsung. PC component for building or upgrading your computer.",
+    "price": 5499,
+    "stock": 20,
+    "imageUrl": "assets/products/samsung990pro.png"
+  },
+  {
+    "id": "corsairrm750e",
+    "name": "Corsair RM750e PSU",
+    "brand": "Corsair",
+    "category": "Components",
+    "description": "Corsair RM750e PSU from Corsair. PC component for building or upgrading your computer.",
+    "price": 6499,
+    "stock": 10,
+    "imageUrl": "assets/products/corsairrm750e.png"
+  },
+  {
+    "id": "watchultra2",
+    "name": "Apple Watch Ultra 2",
+    "brand": "Apple",
+    "category": "Smartwatches",
+    "description": "Apple Watch Ultra 2 smartwatch from Apple. Fitness tracking, notifications and long battery life.",
+    "price": 39999,
+    "stock": 8,
+    "imageUrl": "assets/products/watchultra2.png"
+  },
+  {
+    "id": "galaxywatch7",
+    "name": "Galaxy Watch7",
+    "brand": "Samsung",
+    "category": "Smartwatches",
+    "description": "Galaxy Watch7 smartwatch from Samsung. Fitness tracking, notifications and long battery life.",
+    "price": 12999,
+    "stock": 12,
+    "imageUrl": "assets/products/galaxywatch7.png"
+  },
+  {
+    "id": "huaweiwatchgt5",
+    "name": "Huawei Watch GT5",
+    "brand": "Huawei",
+    "category": "Smartwatches",
+    "description": "Huawei Watch GT5 smartwatch from Huawei. Fitness tracking, notifications and long battery life.",
+    "price": 9999,
+    "stock": 15,
+    "imageUrl": "assets/products/huaweiwatchgt5.png"
+  },
+  {
+    "id": "xiaomiband9",
+    "name": "Xiaomi Smart Band 9",
+    "brand": "Xiaomi",
+    "category": "Smartwatches",
+    "description": "Xiaomi Smart Band 9 smartwatch from Xiaomi. Fitness tracking, notifications and long battery life.",
+    "price": 2499,
+    "stock": 25,
+    "imageUrl": "assets/products/xiaomiband9.png"
+  },
+  {
+    "id": "amazfitgtr4",
+    "name": "Amazfit GTR 4",
+    "brand": "Amazfit",
+    "category": "Smartwatches",
+    "description": "Amazfit GTR 4 smartwatch from Amazfit. Fitness tracking, notifications and long battery life.",
+    "price": 7499,
+    "stock": 10,
+    "imageUrl": "assets/products/amazfitgtr4.png"
+  },
+  {
+    "id": "goprohero13",
+    "name": "GoPro HERO13",
+    "brand": "GoPro",
+    "category": "Cameras & Smart Devices",
+    "description": "GoPro HERO13 from GoPro. Smart device for creators and connected homes.",
+    "price": 24999,
+    "stock": 7,
+    "imageUrl": "assets/products/goprohero13.png"
+  },
+  {
+    "id": "osmopocket3",
+    "name": "DJI Osmo Pocket 3",
+    "brand": "DJI",
+    "category": "Cameras & Smart Devices",
+    "description": "DJI Osmo Pocket 3 from DJI. Smart device for creators and connected homes.",
+    "price": 32999,
+    "stock": 5,
+    "imageUrl": "assets/products/osmopocket3.png"
+  },
+  {
+    "id": "echodot5",
+    "name": "Echo Dot 5",
+    "brand": "Amazon",
+    "category": "Cameras & Smart Devices",
+    "description": "Echo Dot 5 from Amazon. Smart device for creators and connected homes.",
+    "price": 3499,
+    "stock": 15,
+    "imageUrl": "assets/products/echodot5.png"
+  },
+  {
+    "id": "tapoc200",
+    "name": "Tapo C200",
+    "brand": "TP-Link",
+    "category": "Cameras & Smart Devices",
+    "description": "Tapo C200 from TP-Link. Smart device for creators and connected homes.",
+    "price": 1899,
+    "stock": 20,
+    "imageUrl": "assets/products/tapoc200.png"
+  },
+  {
+    "id": "xiaomiair4",
+    "name": "Xiaomi Air Purifier 4",
+    "brand": "Xiaomi",
+    "category": "Cameras & Smart Devices",
+    "description": "Xiaomi Air Purifier 4 from Xiaomi. Smart device for creators and connected homes.",
+    "price": 9999,
+    "stock": 8,
+    "imageUrl": "assets/products/xiaomiair4.png"
+  },
+  {
+    "id": "galaxya56",
+    "name": "Samsung Galaxy A56",
+    "brand": "Samsung",
+    "category": "Smartphones",
+    "description": "Samsung Galaxy A56 smartphone from Samsung. Fast performance, great display and camera for everyday use.",
+    "price": 21999,
+    "stock": 14,
+    "imageUrl": "assets/products/galaxya56.png"
+  },
+  {
+    "id": "pocox7pro",
+    "name": "Poco X7 Pro",
+    "brand": "Xiaomi",
+    "category": "Smartphones",
+    "description": "Poco X7 Pro smartphone from Xiaomi. Fast performance, great display and camera for everyday use.",
+    "price": 16999,
+    "stock": 18,
+    "imageUrl": "assets/products/pocox7pro.png"
+  },
+  {
+    "id": "honor400",
+    "name": "Honor 400",
+    "brand": "Honor",
+    "category": "Smartphones",
+    "description": "Honor 400 smartphone from Honor. Fast performance, great display and camera for everyday use.",
+    "price": 19999,
+    "stock": 10,
+    "imageUrl": "assets/products/honor400.png"
+  },
+  {
+    "id": "ideapadslim3",
+    "name": "Lenovo IdeaPad Slim 3",
+    "brand": "Lenovo",
+    "category": "Laptops",
+    "description": "Lenovo IdeaPad Slim 3 laptop from Lenovo. Reliable performance for study, work and entertainment.",
+    "price": 27999,
+    "stock": 9,
+    "imageUrl": "assets/products/ideapadslim3.png"
+  },
+  {
+    "id": "zenbook14",
+    "name": "ASUS Zenbook 14 OLED",
+    "brand": "ASUS",
+    "category": "Laptops",
+    "description": "ASUS Zenbook 14 OLED laptop from ASUS. Reliable performance for study, work and entertainment.",
+    "price": 54999,
+    "stock": 5,
+    "imageUrl": "assets/products/zenbook14.png"
+  },
+  {
+    "id": "hppavilion15",
+    "name": "HP Pavilion 15",
+    "brand": "HP",
+    "category": "Laptops",
+    "description": "HP Pavilion 15 laptop from HP. Reliable performance for study, work and entertainment.",
+    "price": 32999,
+    "stock": 8,
+    "imageUrl": "assets/products/hppavilion15.png"
+  },
+  {
+    "id": "taba9plus",
+    "name": "Samsung Galaxy Tab A9+",
+    "brand": "Samsung",
+    "category": "Tablets",
+    "description": "Samsung Galaxy Tab A9+ tablet from Samsung. Large bright screen for entertainment, study and productivity.",
+    "price": 11999,
+    "stock": 14,
+    "imageUrl": "assets/products/taba9plus.png"
+  },
+  {
+    "id": "switcholed",
+    "name": "Nintendo Switch OLED",
+    "brand": "Nintendo",
+    "category": "Gaming",
+    "description": "Nintendo Switch OLED from Nintendo. Gaming gear built for comfort, precision and performance.",
+    "price": 21999,
+    "stock": 7,
+    "imageUrl": "assets/products/switcholed.png"
+  },
+  {
+    "id": "xboxseriesx",
+    "name": "Xbox Series X",
+    "brand": "Microsoft",
+    "category": "Gaming",
+    "description": "Xbox Series X from Microsoft. Gaming gear built for comfort, precision and performance.",
+    "price": 33999,
+    "stock": 5,
+    "imageUrl": "assets/products/xboxseriesx.png"
+  },
+  {
+    "id": "quest3",
+    "name": "Meta Quest 3",
+    "brand": "Meta",
+    "category": "Gaming",
+    "description": "Meta Quest 3 from Meta. Gaming gear built for comfort, precision and performance.",
+    "price": 24999,
+    "stock": 6,
+    "imageUrl": "assets/products/quest3.png"
+  },
+  {
+    "id": "gprosuperlight",
+    "name": "Logitech G Pro X Superlight 2",
+    "brand": "Logitech",
+    "category": "Gaming",
+    "description": "Logitech G Pro X Superlight 2 from Logitech. Gaming gear built for comfort, precision and performance.",
+    "price": 6999,
+    "stock": 12,
+    "imageUrl": "assets/products/gprosuperlight.png"
+  },
+  {
+    "id": "arctisnova7",
+    "name": "SteelSeries Arctis Nova 7",
+    "brand": "SteelSeries",
+    "category": "Gaming",
+    "description": "SteelSeries Arctis Nova 7 from SteelSeries. Gaming gear built for comfort, precision and performance.",
+    "price": 7499,
+    "stock": 10,
+    "imageUrl": "assets/products/arctisnova7.png"
+  },
+  {
+    "id": "boseqcultra",
+    "name": "Bose QuietComfort Ultra",
+    "brand": "Bose",
+    "category": "Audio",
+    "description": "Bose QuietComfort Ultra from Bose. Clear, immersive sound for music, calls and movies.",
+    "price": 21999,
+    "stock": 6,
+    "imageUrl": "assets/products/boseqcultra.png"
+  },
+  {
+    "id": "soundcoreliberty4",
+    "name": "Anker Soundcore Liberty 4",
+    "brand": "Anker",
+    "category": "Audio",
+    "description": "Anker Soundcore Liberty 4 from Anker. Clear, immersive sound for music, calls and movies.",
+    "price": 3999,
+    "stock": 20,
+    "imageUrl": "assets/products/soundcoreliberty4.png"
+  },
+  {
+    "id": "airpods4",
+    "name": "AirPods 4",
+    "brand": "Apple",
+    "category": "Audio",
+    "description": "AirPods 4 from Apple. Clear, immersive sound for music, calls and movies.",
+    "price": 8999,
+    "stock": 15,
+    "imageUrl": "assets/products/airpods4.png"
+  },
+  {
+    "id": "marshallemberton2",
+    "name": "Marshall Emberton II",
+    "brand": "Marshall",
+    "category": "Audio",
+    "description": "Marshall Emberton II from Marshall. Clear, immersive sound for music, calls and movies.",
+    "price": 9999,
+    "stock": 8,
+    "imageUrl": "assets/products/marshallemberton2.png"
+  },
+  {
+    "id": "lg27up850",
+    "name": "LG 27UP850N 4K Monitor",
+    "brand": "LG",
+    "category": "Monitors",
+    "description": "LG 27UP850N 4K Monitor monitor from LG. Sharp, smooth display for gaming and work.",
+    "price": 17999,
+    "stock": 6,
+    "imageUrl": "assets/products/lg27up850.png"
+  },
+  {
+    "id": "wdsn850x",
+    "name": "WD Black SN850X 1TB",
+    "brand": "Western Digital",
+    "category": "Components",
+    "description": "WD Black SN850X 1TB from Western Digital. PC component for building or upgrading your computer.",
+    "price": 5999,
+    "stock": 15,
+    "imageUrl": "assets/products/wdsn850x.png"
+  },
+  {
+    "id": "corei714700k",
+    "name": "Intel Core i7-14700K",
+    "brand": "Intel",
+    "category": "Components",
+    "description": "Intel Core i7-14700K from Intel. PC component for building or upgrading your computer.",
+    "price": 21999,
+    "stock": 7,
+    "imageUrl": "assets/products/corei714700k.png"
+  },
+  {
+    "id": "garminfr265",
+    "name": "Garmin Forerunner 265",
+    "brand": "Garmin",
+    "category": "Smartwatches",
+    "description": "Garmin Forerunner 265 smartwatch from Garmin. Fitness tracking, notifications and long battery life.",
+    "price": 18999,
+    "stock": 6,
+    "imageUrl": "assets/products/garminfr265.png"
+  },
+  {
+    "id": "canonr50",
+    "name": "Canon EOS R50",
+    "brand": "Canon",
+    "category": "Cameras & Smart Devices",
+    "description": "Canon EOS R50 from Canon. Smart device for creators and connected homes.",
+    "price": 37999,
+    "stock": 4,
+    "imageUrl": "assets/products/canonr50.png"
+  },
+  {
+    "id": "insta360x4",
+    "name": "Insta360 X4",
+    "brand": "Insta360",
+    "category": "Cameras & Smart Devices",
+    "description": "Insta360 X4 from Insta360. Smart device for creators and connected homes.",
+    "price": 20999,
+    "stock": 6,
+    "imageUrl": "assets/products/insta360x4.png"
+  },
+  {
+    "id": "tplinkax55",
+    "name": "TP-Link Archer AX55 Router",
+    "brand": "TP-Link",
+    "category": "Cameras & Smart Devices",
+    "description": "TP-Link Archer AX55 Router from TP-Link. Smart device for creators and connected homes.",
+    "price": 3499,
+    "stock": 16,
+    "imageUrl": "assets/products/tplinkax55.png"
+  },
+  {
+    "id": "airtag",
+    "name": "Apple AirTag",
+    "brand": "Apple",
+    "category": "Accessories",
+    "description": "Apple AirTag from Apple. A useful everyday tech accessory.",
+    "price": 1999,
+    "stock": 30,
+    "imageUrl": "assets/products/airtag.png"
+  }
+]
